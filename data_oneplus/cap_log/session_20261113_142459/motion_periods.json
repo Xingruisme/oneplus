@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "regions": {
+    "0": {
+      "region_name": "thumb",
+      "automatic": [
+        [
+          0.0,
+          6.8
+        ]
+      ],
+      "manual": null
+    }
+  }
+}

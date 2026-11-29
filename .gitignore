@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Session recordings (data_oneplus/) ARE committed since 2026-11-29 (private repository; asked for by the user).
+# Before that they were kept local with:  data_oneplus/
+
+# Android local SDK path and build outputs
+oneplus-cap-monitor/local.properties
+oneplus-cap-monitor/.gradle/
+oneplus-cap-monitor/build/
+oneplus-cap-monitor/app/build/

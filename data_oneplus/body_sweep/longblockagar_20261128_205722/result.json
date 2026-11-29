@@ -1,0 +1,1212 @@
+{
+ "run": "longblockagar_20261128_205722",
+ "frames": 1940,
+ "fps": 6.711401835660979,
+ "frame_gap_p95_ms": 156.00013732910156,
+ "transmitted": true,
+ "thresholds": {
+  "level_z": 5.0,
+  "noise_db": 38.194472585153264,
+  "min_blob_nodes": 2
+ },
+ "jump_counts": 50.0,
+ "node_noise_counts": {
+  "median": 0.993082585260344,
+  "floor": 0.5
+ },
+ "lead_touch": {
+  "max": 751.0,
+  "node": [
+   21,
+   36
+  ]
+ },
+ "responding": [
+  140690.24561403508,
+  100241.8,
+  110611.64137931034,
+  127291.1746031746,
+  147143.9266055046,
+  188690.44705882354
+ ],
+ "top": [
+  {
+   "carrier_hz": 140690.24561403508,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 23,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 15.729999343195008,
+    "counts": 52.25
+   },
+   "noise": {
+    "node": [
+     18,
+     37
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 66,
+   "nodes_over_db": 0,
+   "blob_z": 48,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 100241.8,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 20,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 14.412894135032746,
+    "counts": 47.875
+   },
+   "noise": {
+    "node": [
+     14,
+     40
+    ],
+    "db": 6.965747917964732,
+    "on_rms": 4.5934736311423405
+   },
+   "nodes_over_z": 82,
+   "nodes_over_db": 0,
+   "blob_z": 65,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 110611.64137931034,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 15,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": -8.764929025117532,
+    "counts": -35.375
+   },
+   "noise": {
+    "node": [
+     10,
+     40
+    ],
+    "db": 8.882245736985293,
+    "on_rms": 4.751730986537543
+   },
+   "nodes_over_z": 8,
+   "nodes_over_db": 0,
+   "blob_z": 4,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 127291.1746031746,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 12,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": 8.238413853997397,
+    "counts": 33.25
+   },
+   "noise": {
+    "node": [
+     19,
+     33
+    ],
+    "db": 10.615999725448525,
+    "on_rms": 3.598610843089316
+   },
+   "nodes_over_z": 5,
+   "nodes_over_db": 0,
+   "blob_z": 4,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 133655.73333333334,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 11,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 6.6984207729395004,
+    "counts": 22.25
+   },
+   "noise": {
+    "node": [
+     18,
+     34
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 5,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 147143.9266055046,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 16,
+   "level": {
+    "node": [
+     18,
+     36
+    ],
+    "z": 6.695218490978102,
+    "counts": 48.5
+   },
+   "noise": {
+    "node": [
+     18,
+     36
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 28,
+   "nodes_over_db": 0,
+   "blob_z": 25,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 433478.0540540541,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     4,
+     18
+    ],
+    "z": 6.09868341479859,
+    "counts": 4.75
+   },
+   "noise": {
+    "node": [
+     22,
+     35
+    ],
+    "db": 13.145324660676284,
+    "on_rms": 4.430753767404416
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 276529.1034482759,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     9,
+     28
+    ],
+    "z": -5.868320960896645,
+    "counts": -4.0
+   },
+   "noise": {
+    "node": [
+     12,
+     9
+    ],
+    "db": -2.3976033892505857,
+    "on_rms": 0.0
+   },
+   "nodes_over_z": 7,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  }
+ ],
+ "carriers": [
+  {
+   "carrier_hz": 100241.8,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 20,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 14.412894135032746,
+    "counts": 47.875
+   },
+   "noise": {
+    "node": [
+     14,
+     40
+    ],
+    "db": 6.965747917964732,
+    "on_rms": 4.5934736311423405
+   },
+   "nodes_over_z": 82,
+   "nodes_over_db": 0,
+   "blob_z": 65,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 104828.02614379085,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 17,
+   "level": {
+    "node": [
+     16,
+     27
+    ],
+    "z": 3.891140574055623,
+    "counts": 3.25
+   },
+   "noise": {
+    "node": [
+     20,
+     40
+    ],
+    "db": 7.656140442284022,
+    "on_rms": 4.915068131454752
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 110611.64137931034,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 15,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": -8.764929025117532,
+    "counts": -35.375
+   },
+   "noise": {
+    "node": [
+     10,
+     40
+    ],
+    "db": 8.882245736985293,
+    "on_rms": 4.751730986537543
+   },
+   "nodes_over_z": 8,
+   "nodes_over_db": 0,
+   "blob_z": 4,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 115386.24460431654,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 14,
+   "level": {
+    "node": [
+     16,
+     47
+    ],
+    "z": -3.5340905362437094,
+    "counts": -2.25
+   },
+   "noise": {
+    "node": [
+     24,
+     38
+    ],
+    "db": 7.84832835740159,
+    "on_rms": 3.576237364075618
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 121505.21212121213,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 9,
+   "level": {
+    "node": [
+     10,
+     4
+    ],
+    "z": 4.480930724467889,
+    "counts": 3.75
+   },
+   "noise": {
+    "node": [
+     18,
+     38
+    ],
+    "db": 11.180993120779945,
+    "on_rms": 4.594046490610944
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 127291.1746031746,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 12,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": 8.238413853997397,
+    "counts": 33.25
+   },
+   "noise": {
+    "node": [
+     19,
+     33
+    ],
+    "db": 10.615999725448525,
+    "on_rms": 3.598610843089316
+   },
+   "nodes_over_z": 5,
+   "nodes_over_db": 0,
+   "blob_z": 4,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 133655.73333333334,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 11,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 6.6984207729395004,
+    "counts": 22.25
+   },
+   "noise": {
+    "node": [
+     18,
+     34
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 5,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 140690.24561403508,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 23,
+   "level": {
+    "node": [
+     20,
+     34
+    ],
+    "z": 15.729999343195008,
+    "counts": 52.25
+   },
+   "noise": {
+    "node": [
+     18,
+     37
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 66,
+   "nodes_over_db": 0,
+   "blob_z": 48,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 147143.9266055046,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 16,
+   "level": {
+    "node": [
+     18,
+     36
+    ],
+    "z": 6.695218490978102,
+    "counts": 48.5
+   },
+   "noise": {
+    "node": [
+     18,
+     36
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 28,
+   "nodes_over_db": 0,
+   "blob_z": 25,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 155715.41747572814,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     14,
+     30
+    ],
+    "z": 4.478727168532093,
+    "counts": 2.5
+   },
+   "noise": {
+    "node": [
+     21,
+     35
+    ],
+    "db": 13.627205095512707,
+    "on_rms": 4.696022953409339
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 163660.08163265305,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     16,
+     10
+    ],
+    "z": -5.151367329734279,
+    "counts": -3.0
+   },
+   "noise": {
+    "node": [
+     36,
+     34
+    ],
+    "db": 12.615758738380446,
+    "on_rms": 4.154895653892748
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 170624.3404255319,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     30,
+     10
+    ],
+    "z": 5.141345204813928,
+    "counts": 5.0
+   },
+   "noise": {
+    "node": [
+     20,
+     35
+    ],
+    "db": 13.873898263387295,
+    "on_rms": 4.8373546489791295
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 180209.9775280899,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     24,
+     7
+    ],
+    "z": 5.0388670233052375,
+    "counts": 4.25
+   },
+   "noise": {
+    "node": [
+     20,
+     35
+    ],
+    "db": 14.065401804339553,
+    "on_rms": 4.949747468305833
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 188690.44705882354,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 3,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": 5.203208749893093,
+    "counts": 21.0
+   },
+   "noise": {
+    "node": [
+     20,
+     35
+    ],
+    "db": 14.14973347970818,
+    "on_rms": 5.0
+   },
+   "nodes_over_z": 5,
+   "nodes_over_db": 0,
+   "blob_z": 3,
+   "blob_db": 0,
+   "responds": true,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 198008.4938271605,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 1,
+   "level": {
+    "node": [
+     21,
+     39
+    ],
+    "z": 3.3449199106455594,
+    "counts": 13.5
+   },
+   "noise": {
+    "node": [
+     22,
+     36
+    ],
+    "db": 6.690067809585756,
+    "on_rms": 4.751730986537543
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 208294.64935064936,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     23,
+     31
+    ],
+    "z": -3.510291676058659,
+    "counts": -2.25
+   },
+   "noise": {
+    "node": [
+     20,
+     37
+    ],
+    "db": 6.545147470805882,
+    "on_rms": 4.071725355229777
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 219708.05479452055,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     15,
+     39
+    ],
+    "z": 3.9541590951376584,
+    "counts": 3.25
+   },
+   "noise": {
+    "node": [
+     23,
+     35
+    ],
+    "db": 5.848734347116982,
+    "on_rms": 3.3333333333333335
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 229124.11428571428,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     21,
+     19
+    ],
+    "z": 2.900408787398877,
+    "counts": 1.5
+   },
+   "noise": {
+    "node": [
+     13,
+     49
+    ],
+    "db": 5.898255349109506,
+    "on_rms": 2.9533408577782247
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 239383.40298507462,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     4,
+     15
+    ],
+    "z": -3.861642228606165,
+    "counts": -2.5
+   },
+   "noise": {
+    "node": [
+     20,
+     39
+    ],
+    "db": 5.945068534375164,
+    "on_rms": 4.123105625617661
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 254582.3492063492,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     12,
+     16
+    ],
+    "z": 4.690033664123246,
+    "counts": 2.375
+   },
+   "noise": {
+    "node": [
+     2,
+     52
+    ],
+    "db": 2.8551782948573354,
+    "on_rms": 2.051956704170308
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 267311.4666666667,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     11,
+     47
+    ],
+    "z": 5.582711408148077,
+    "counts": 4.125
+   },
+   "noise": {
+    "node": [
+     10,
+     28
+    ],
+    "db": 2.3276516410545485,
+    "on_rms": 2.0548046676563256
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 276529.1034482759,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     9,
+     28
+    ],
+    "z": -5.868320960896645,
+    "counts": -4.0
+   },
+   "noise": {
+    "node": [
+     12,
+     9
+    ],
+    "db": -2.3976033892505857,
+    "on_rms": 0.0
+   },
+   "nodes_over_z": 7,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 291612.5090909091,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 4,
+   "level": {
+    "node": [
+     12,
+     24
+    ],
+    "z": -5.2654375140879885,
+    "counts": -3.375
+   },
+   "noise": {
+    "node": [
+     12,
+     36
+    ],
+    "db": 3.6317790241282566,
+    "on_rms": 2.0
+   },
+   "nodes_over_z": 3,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 308436.3076923077,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     13,
+     17
+    ],
+    "z": -4.7785384611365656,
+    "counts": -4.375
+   },
+   "noise": {
+    "node": [
+     19,
+     34
+    ],
+    "db": 4.498471698530005,
+    "on_rms": 2.4899799195977463
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 320773.76,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     3,
+     6
+    ],
+    "z": 3.088392452220297,
+    "counts": 2.625
+   },
+   "noise": {
+    "node": [
+     31,
+     53
+    ],
+    "db": 6.096131292184083,
+    "on_rms": 3.34821240601451
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 341248.6808510638,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 7,
+   "level": {
+    "node": [
+     9,
+     36
+    ],
+    "z": -3.283773975327109,
+    "counts": -1.75
+   },
+   "noise": {
+    "node": [
+     10,
+     40
+    ],
+    "db": 6.996491201615058,
+    "on_rms": 4.096068575814836
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 356415.2888888889,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     11,
+     29
+    ],
+    "z": -4.010738274355028,
+    "counts": -2.75
+   },
+   "noise": {
+    "node": [
+     20,
+     37
+    ],
+    "db": 5.505501718781959,
+    "on_rms": 3.7416573867739413
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 372992.74418604653,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 2,
+   "level": {
+    "node": [
+     2,
+     33
+    ],
+    "z": 4.560492123772569,
+    "counts": 4.0
+   },
+   "noise": {
+    "node": [
+     20,
+     37
+    ],
+    "db": 14.065401804339553,
+    "on_rms": 4.949747468305833
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": true
+  },
+  {
+   "carrier_hz": 391187.51219512196,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     35,
+     10
+    ],
+    "z": 5.477225575051662,
+    "counts": 3.75
+   },
+   "noise": {
+    "node": [
+     37,
+     35
+    ],
+    "db": 12.624510897304296,
+    "on_rms": 4.159326868617084
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 411248.41025641025,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     23,
+     5
+    ],
+    "z": -5.709575372681369,
+    "counts": -4.0
+   },
+   "noise": {
+    "node": [
+     22,
+     38
+    ],
+    "db": 14.014005407815443,
+    "on_rms": 4.919349550499537
+   },
+   "nodes_over_z": 3,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 433478.0540540541,
+   "reps_used": 2,
+   "frames_on": 21,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     4,
+     18
+    ],
+    "z": 6.09868341479859,
+    "counts": 4.75
+   },
+   "noise": {
+    "node": [
+     22,
+     35
+    ],
+    "db": 13.145324660676284,
+    "on_rms": 4.430753767404416
+   },
+   "nodes_over_z": 1,
+   "nodes_over_db": 0,
+   "blob_z": 1,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 458248.22857142857,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     0,
+     0
+    ],
+    "z": 0.0,
+    "counts": 0.0
+   },
+   "noise": {
+    "node": [
+     0,
+     0
+    ],
+    "db": 0.0,
+    "on_rms": 0.0
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 471726.1176470588,
+   "reps_used": 2,
+   "frames_on": 22,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     0,
+     0
+    ],
+    "z": 0.0,
+    "counts": 0.0
+   },
+   "noise": {
+    "node": [
+     0,
+     0
+    ],
+    "db": 0.0,
+    "on_rms": 0.0
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  },
+  {
+   "carrier_hz": 501209.0,
+   "reps_used": 2,
+   "frames_on": 20,
+   "touch_jumps": 0,
+   "level": {
+    "node": [
+     0,
+     0
+    ],
+    "z": 0.0,
+    "counts": 0.0
+   },
+   "noise": {
+    "node": [
+     0,
+     0
+    ],
+    "db": 0.0,
+    "on_rms": 0.0
+   },
+   "nodes_over_z": 0,
+   "nodes_over_db": 0,
+   "blob_z": 0,
+   "blob_db": 0,
+   "responds": false,
+   "touch_artifact_risk": false
+  }
+ ]
+}

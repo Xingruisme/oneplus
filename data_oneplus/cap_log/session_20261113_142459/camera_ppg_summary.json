@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "source": "front_camera",
+  "package": "com.screenbloodflow.onepluscap",
+  "component": "com.screenbloodflow.onepluscap/.CameraPpgActivity",
+  "activity": ".CameraPpgActivity",
+  "service_launcher": ".CameraPpgServiceLauncher",
+  "service": ".CameraPpgService",
+  "screen_off": false,
+  "host_port": 5057,
+  "device_port": 5057,
+  "roi_fraction": 0.6,
+  "green_csv": "ppg_green.csv",
+  "green_csv_channel": "red",
+  "full_csv": "camera_ppg.csv",
+  "samples": 134,
+  "actual_duration_s": 8.864,
+  "achieved_sample_rate_hz": 15.117328519855594,
+  "elapsed_clock": "device",
+  "device_epoch_anchor_ms": 1794597900582,
+  "error": ""
+}

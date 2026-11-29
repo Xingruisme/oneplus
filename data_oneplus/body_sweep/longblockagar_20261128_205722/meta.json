@@ -1,0 +1,586 @@
+{
+ "args": {
+  "mode": "run",
+  "dir": null,
+  "control": null,
+  "carriers": "log:100e3:505e3:5%",
+  "block": 2.0,
+  "reps": 2,
+  "quick": false,
+  "lead": 10.0,
+  "tail": 4.0,
+  "wave": "square",
+  "port": null,
+  "board": "msp",
+  "tx_level": "1A",
+  "serial": null,
+  "adb": null,
+  "no_tx": false,
+  "label": "longblockagar",
+  "site": "agar",
+  "current": "",
+  "current_ma": 2.5,
+  "phantom": false,
+  "note": "",
+  "jump": 50.0,
+  "min_blob": 2,
+  "yes": false
+ },
+ "pad_model": "OPD2203",
+ "device": "OnePlus Pad (Novatek NT36532, 38 x 54)",
+ "product_device": "OP59BCL1",
+ "map": "controller delta map",
+ "adb_serial": "DM5DWGHQAEJZF6V8",
+ "carriers_hz_requested": [
+  100000.0,
+  105000.0,
+  110250.0,
+  115762.5,
+  121550.6,
+  127628.2,
+  134009.6,
+  140710.0,
+  147745.5,
+  155132.8,
+  162889.5,
+  171033.9,
+  179585.6,
+  188564.9,
+  197993.2,
+  207892.8,
+  218287.5,
+  229201.8,
+  240661.9,
+  252695.0,
+  265329.8,
+  278596.3,
+  292526.1,
+  307152.4,
+  322510.0,
+  338635.5,
+  355567.3,
+  373345.6,
+  392012.9,
+  411613.6,
+  432194.2,
+  453803.9,
+  476494.1,
+  500318.9
+ ],
+ "carriers_hz_actual": [
+  100241.8,
+  104828.02614379085,
+  110611.64137931034,
+  115386.24460431654,
+  121505.21212121213,
+  127291.1746031746,
+  133655.73333333334,
+  140690.24561403508,
+  147143.9266055046,
+  155715.41747572814,
+  163660.08163265305,
+  170624.3404255319,
+  180209.9775280899,
+  188690.44705882354,
+  198008.4938271605,
+  208294.64935064936,
+  219708.05479452055,
+  229124.11428571428,
+  239383.40298507462,
+  254582.3492063492,
+  267311.4666666667,
+  276529.1034482759,
+  291612.5090909091,
+  308436.3076923077,
+  320773.76,
+  341248.6808510638,
+  356415.2888888889,
+  372992.74418604653,
+  391187.51219512196,
+  411248.41025641025,
+  433478.0540540541,
+  458248.22857142857,
+  471726.1176470588,
+  501209.0
+ ],
+ "blocks": [
+  {
+   "carrier": 0,
+   "rep": 0,
+   "on": 0.0,
+   "off": 2.0
+  },
+  {
+   "carrier": 0,
+   "rep": 1,
+   "on": 4.0,
+   "off": 6.0
+  },
+  {
+   "carrier": 1,
+   "rep": 0,
+   "on": 8.0,
+   "off": 10.0
+  },
+  {
+   "carrier": 1,
+   "rep": 1,
+   "on": 12.0,
+   "off": 14.0
+  },
+  {
+   "carrier": 2,
+   "rep": 0,
+   "on": 16.0,
+   "off": 18.0
+  },
+  {
+   "carrier": 2,
+   "rep": 1,
+   "on": 20.0,
+   "off": 22.0
+  },
+  {
+   "carrier": 3,
+   "rep": 0,
+   "on": 24.0,
+   "off": 26.0
+  },
+  {
+   "carrier": 3,
+   "rep": 1,
+   "on": 28.0,
+   "off": 30.0
+  },
+  {
+   "carrier": 4,
+   "rep": 0,
+   "on": 32.0,
+   "off": 34.0
+  },
+  {
+   "carrier": 4,
+   "rep": 1,
+   "on": 36.0,
+   "off": 38.0
+  },
+  {
+   "carrier": 5,
+   "rep": 0,
+   "on": 40.0,
+   "off": 42.0
+  },
+  {
+   "carrier": 5,
+   "rep": 1,
+   "on": 44.0,
+   "off": 46.0
+  },
+  {
+   "carrier": 6,
+   "rep": 0,
+   "on": 48.0,
+   "off": 50.0
+  },
+  {
+   "carrier": 6,
+   "rep": 1,
+   "on": 52.0,
+   "off": 54.0
+  },
+  {
+   "carrier": 7,
+   "rep": 0,
+   "on": 56.0,
+   "off": 58.0
+  },
+  {
+   "carrier": 7,
+   "rep": 1,
+   "on": 60.0,
+   "off": 62.0
+  },
+  {
+   "carrier": 8,
+   "rep": 0,
+   "on": 64.0,
+   "off": 66.0
+  },
+  {
+   "carrier": 8,
+   "rep": 1,
+   "on": 68.0,
+   "off": 70.0
+  },
+  {
+   "carrier": 9,
+   "rep": 0,
+   "on": 72.0,
+   "off": 74.0
+  },
+  {
+   "carrier": 9,
+   "rep": 1,
+   "on": 76.0,
+   "off": 78.0
+  },
+  {
+   "carrier": 10,
+   "rep": 0,
+   "on": 80.0,
+   "off": 82.0
+  },
+  {
+   "carrier": 10,
+   "rep": 1,
+   "on": 84.0,
+   "off": 86.0
+  },
+  {
+   "carrier": 11,
+   "rep": 0,
+   "on": 88.0,
+   "off": 90.0
+  },
+  {
+   "carrier": 11,
+   "rep": 1,
+   "on": 92.0,
+   "off": 94.0
+  },
+  {
+   "carrier": 12,
+   "rep": 0,
+   "on": 96.0,
+   "off": 98.0
+  },
+  {
+   "carrier": 12,
+   "rep": 1,
+   "on": 100.0,
+   "off": 102.0
+  },
+  {
+   "carrier": 13,
+   "rep": 0,
+   "on": 104.0,
+   "off": 106.0
+  },
+  {
+   "carrier": 13,
+   "rep": 1,
+   "on": 108.0,
+   "off": 110.0
+  },
+  {
+   "carrier": 14,
+   "rep": 0,
+   "on": 112.0,
+   "off": 114.0
+  },
+  {
+   "carrier": 14,
+   "rep": 1,
+   "on": 116.0,
+   "off": 118.0
+  },
+  {
+   "carrier": 15,
+   "rep": 0,
+   "on": 120.0,
+   "off": 122.0
+  },
+  {
+   "carrier": 15,
+   "rep": 1,
+   "on": 124.0,
+   "off": 126.0
+  },
+  {
+   "carrier": 16,
+   "rep": 0,
+   "on": 128.0,
+   "off": 130.0
+  },
+  {
+   "carrier": 16,
+   "rep": 1,
+   "on": 132.0,
+   "off": 134.0
+  },
+  {
+   "carrier": 17,
+   "rep": 0,
+   "on": 136.0,
+   "off": 138.0
+  },
+  {
+   "carrier": 17,
+   "rep": 1,
+   "on": 140.0,
+   "off": 142.0
+  },
+  {
+   "carrier": 18,
+   "rep": 0,
+   "on": 144.0,
+   "off": 146.0
+  },
+  {
+   "carrier": 18,
+   "rep": 1,
+   "on": 148.0,
+   "off": 150.0
+  },
+  {
+   "carrier": 19,
+   "rep": 0,
+   "on": 152.0,
+   "off": 154.0
+  },
+  {
+   "carrier": 19,
+   "rep": 1,
+   "on": 156.0,
+   "off": 158.0
+  },
+  {
+   "carrier": 20,
+   "rep": 0,
+   "on": 160.0,
+   "off": 162.0
+  },
+  {
+   "carrier": 20,
+   "rep": 1,
+   "on": 164.0,
+   "off": 166.0
+  },
+  {
+   "carrier": 21,
+   "rep": 0,
+   "on": 168.0,
+   "off": 170.0
+  },
+  {
+   "carrier": 21,
+   "rep": 1,
+   "on": 172.0,
+   "off": 174.0
+  },
+  {
+   "carrier": 22,
+   "rep": 0,
+   "on": 176.0,
+   "off": 178.0
+  },
+  {
+   "carrier": 22,
+   "rep": 1,
+   "on": 180.0,
+   "off": 182.0
+  },
+  {
+   "carrier": 23,
+   "rep": 0,
+   "on": 184.0,
+   "off": 186.0
+  },
+  {
+   "carrier": 23,
+   "rep": 1,
+   "on": 188.0,
+   "off": 190.0
+  },
+  {
+   "carrier": 24,
+   "rep": 0,
+   "on": 192.0,
+   "off": 194.0
+  },
+  {
+   "carrier": 24,
+   "rep": 1,
+   "on": 196.0,
+   "off": 198.0
+  },
+  {
+   "carrier": 25,
+   "rep": 0,
+   "on": 200.0,
+   "off": 202.0
+  },
+  {
+   "carrier": 25,
+   "rep": 1,
+   "on": 204.0,
+   "off": 206.0
+  },
+  {
+   "carrier": 26,
+   "rep": 0,
+   "on": 208.0,
+   "off": 210.0
+  },
+  {
+   "carrier": 26,
+   "rep": 1,
+   "on": 212.0,
+   "off": 214.0
+  },
+  {
+   "carrier": 27,
+   "rep": 0,
+   "on": 216.0,
+   "off": 218.0
+  },
+  {
+   "carrier": 27,
+   "rep": 1,
+   "on": 220.0,
+   "off": 222.0
+  },
+  {
+   "carrier": 28,
+   "rep": 0,
+   "on": 224.0,
+   "off": 226.0
+  },
+  {
+   "carrier": 28,
+   "rep": 1,
+   "on": 228.0,
+   "off": 230.0
+  },
+  {
+   "carrier": 29,
+   "rep": 0,
+   "on": 232.0,
+   "off": 234.0
+  },
+  {
+   "carrier": 29,
+   "rep": 1,
+   "on": 236.0,
+   "off": 238.0
+  },
+  {
+   "carrier": 30,
+   "rep": 0,
+   "on": 240.0,
+   "off": 242.0
+  },
+  {
+   "carrier": 30,
+   "rep": 1,
+   "on": 244.0,
+   "off": 246.0
+  },
+  {
+   "carrier": 31,
+   "rep": 0,
+   "on": 248.0,
+   "off": 250.0
+  },
+  {
+   "carrier": 31,
+   "rep": 1,
+   "on": 252.0,
+   "off": 254.0
+  },
+  {
+   "carrier": 32,
+   "rep": 0,
+   "on": 256.0,
+   "off": 258.0
+  },
+  {
+   "carrier": 32,
+   "rep": 1,
+   "on": 260.0,
+   "off": 262.0
+  },
+  {
+   "carrier": 33,
+   "rep": 0,
+   "on": 264.0,
+   "off": 266.0
+  },
+  {
+   "carrier": 33,
+   "rep": 1,
+   "on": 268.0,
+   "off": 270.0
+  }
+ ],
+ "schedule_s": 272.0,
+ "t_first": 1795917165.7360127,
+ "clock_offset_start": {
+  "offset_s": 0.16193604469299316,
+  "rtt_s": 0.0337369441986084
+ },
+ "clock_offset_end": {
+  "offset_s": 0.15902471542358398,
+  "rtt_s": 0.025290250778198242
+ },
+ "clock_offset_used_s": 0.16048038005828857,
+ "frames_without_device_stamp": 0,
+ "skipped_frames": 0,
+ "tx": {
+  "line": "MspTRX msp1 - galvanic transmitter (MSP-EXP430FR5994, carrier P1.3 = 16 MHz / N, RX P3.0 = A12, ADG729 level switch SDA P7.0 / SCL P7.1: found at 0x44) smclk=16036288 Hz measured, crystal ok, watchdog 1 s, cw hold 60 s, last boot user",
+  "clock": {
+   "smclk_hz": 16038688.0,
+   "measured": true,
+   "crystal": true,
+   "line": "# clk smclk=16038688 measured=1 fresh=1 nominal=16000000 crystal=1 nmin=8 nmax=16383 maxw=4096"
+  }
+ },
+ "board": "msp",
+ "tx_level": "1A",
+ "carrier_n": [
+  160,
+  153,
+  145,
+  139,
+  132,
+  126,
+  120,
+  114,
+  109,
+  103,
+  98,
+  94,
+  89,
+  85,
+  81,
+  77,
+  73,
+  70,
+  67,
+  63,
+  60,
+  58,
+  55,
+  52,
+  50,
+  47,
+  45,
+  43,
+  41,
+  39,
+  37,
+  35,
+  34,
+  32
+ ],
+ "carriers_merged_hz": [],
+ "carriers_dropped_hz": [],
+ "smclk_hz": 16038688.0,
+ "guard_s": {
+  "start": 0.35,
+  "end": 0.1
+ },
+ "source": "delta",
+ "recorded_at": "20261128_205722",
+ "script": "/home/semanticsignals/xingru/screen-bloodflow-core-main/pad_body_sweep.py"
+}

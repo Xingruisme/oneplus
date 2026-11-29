@@ -1,0 +1,131 @@
+{
+  "started_utc": "2026-11-13T19:24:59.428588+00:00",
+  "run_name": "oneplus_camera_test",
+  "storage": {
+    "session_dir": "/home/semanticsignals/xingru/screen-bloodflow-core-main/data_oneplus/cap_log/session_20261113_142459",
+    "parent_dir": "/home/semanticsignals/xingru/screen-bloodflow-core-main/data_oneplus/cap_log",
+    "folder_name": "session_20261113_142459"
+  },
+  "duration_seconds": 8.829,
+  "activity_labels": [],
+  "sample_rate_hz": 8.0,
+  "device": {
+    "ro.product.model": "OPD2203",
+    "ro.product.device": "OP59BCL1",
+    "ro.build.version.release": "16",
+    "ro.build.fingerprint": "OnePlus/OPD2203/OP59BCL1:16/BP2A.250605.015/T.R4T3.4b31a54-282f92c:user/release-keys"
+  },
+  "oneplus": {
+    "controller": "Novatek NT36532",
+    "matrix_shape": "38x54",
+    "source": "delta",
+    "read_mode": "stream",
+    "touch_safe_sleep_ms": 0,
+    "capacitance_sources": {
+      "raw": {
+        "path": "/proc/touchpanel/debug_info/baseline",
+        "section": "raw_data"
+      },
+      "baseline": {
+        "path": "/proc/touchpanel/debug_info/baseline",
+        "section": "basline_data"
+      },
+      "delta": {
+        "path": "/proc/touchpanel/debug_info/delta",
+        "section": "diff_data"
+      }
+    },
+    "notes": [
+      "Values are controller units, not calibrated farads.",
+      "delta source is diff_data (~8 Hz stream); raw is raw_data (~0.8 Hz)."
+    ]
+  },
+  "camera_ppg": {
+    "enabled": true,
+    "source": "front_camera",
+    "package": "com.screenbloodflow.onepluscap",
+    "activity": ".CameraPpgActivity",
+    "service_launcher": ".CameraPpgServiceLauncher",
+    "service": ".CameraPpgService",
+    "screen_off": false,
+    "port": 5057,
+    "roi_fraction": 0.6,
+    "green_csv": "ppg_green.csv",
+    "green_csv_channel": "red",
+    "full_csv": "camera_ppg.csv",
+    "protocol": "on-device ROI mean, deviceTsMs,green,red,blue over TCP",
+    "notes": [
+      "ppg_green.csv keeps the serial schema but logs the camera red channel.",
+      "Default path is CameraPpgActivity (screen-on); --screen-off uses CameraPpgService.",
+      "Camera PPG is a comparison trace when MAX30101 is available."
+    ]
+  },
+  "serial_ppg": {
+    "enabled": false,
+    "port": "auto",
+    "baud": 115200,
+    "csv": "serial_ppg.csv",
+    "configured_sample_rate_hz": 50.0,
+    "protocol": "MAX30101 binary (0xAA + red/ir/green uint32)",
+    "notes": [
+      "Primary reference for live FFT, top-4 CPG correlation, pressure coach, and quality scoring."
+    ]
+  },
+  "continuous_preview_stream": true,
+  "discarded_preview_duration_s": 20.040025355061516,
+  "locked_finger_palm_regions": [
+    {
+      "name": "thumb",
+      "kind": "finger",
+      "y_min": 23,
+      "y_max": 31,
+      "x_min": 38,
+      "x_max": 46,
+      "patch_size": 8
+    },
+    {
+      "name": "index",
+      "kind": "finger",
+      "y_min": 10,
+      "y_max": 18,
+      "x_min": 30,
+      "x_max": 38,
+      "patch_size": 8
+    },
+    {
+      "name": "middle",
+      "kind": "finger",
+      "y_min": 8,
+      "y_max": 16,
+      "x_min": 21,
+      "x_max": 29,
+      "patch_size": 8
+    },
+    {
+      "name": "ring",
+      "kind": "finger",
+      "y_min": 13,
+      "y_max": 21,
+      "x_min": 13,
+      "x_max": 21,
+      "patch_size": 8
+    },
+    {
+      "name": "little",
+      "kind": "finger",
+      "y_min": 21,
+      "y_max": 29,
+      "x_min": 10,
+      "x_max": 18,
+      "patch_size": 8
+    }
+  ],
+  "device_epoch_anchor_ms": 1794597900582,
+  "recording_edge_trim": {
+    "requested_each_end_s": 0.0,
+    "recording_duration_before_trim_s": 8.87049,
+    "saved_preview_start_s": 20.040025,
+    "saved_preview_stop_s": 28.910515,
+    "saved_duration_s": 8.87049
+  }
+}

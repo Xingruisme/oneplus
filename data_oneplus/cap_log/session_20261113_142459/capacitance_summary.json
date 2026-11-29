@@ -1,0 +1,16 @@
+{
+  "frames": 68,
+  "matrix_records": 68,
+  "source": "delta",
+  "read_mode": "stream",
+  "errors": {},
+  "csv": "capacitance.csv",
+  "requested_sample_rate_hz": 8.0,
+  "actual_duration_s": 8.829,
+  "achieved_frame_rate_hz": 7.7018914939404235,
+  "baseline_frames": 1,
+  "matrix_shape": "38x54",
+  "stream_restarts": 0,
+  "elapsed_clock": "device",
+  "device_epoch_anchor_ms": 1794597900582
+}
